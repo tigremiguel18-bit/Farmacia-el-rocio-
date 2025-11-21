@@ -1,176 +1,140 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Farmacia El Rocío</title>
-  <style>
-    :root{
-      --accent:#2b7a78;
-      --muted:#6b7280;
-      --card:#ffffff;
-      --bg:#f5f7f8;
-      --maxw:980px;
-    }
-    *{box-sizing:border-box}
-    body{
-      margin:0;
-      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
-      background:var(--bg);
-      color:#111827;
-      -webkit-font-smoothing:antialiased;
-      -moz-osx-font-smoothing:grayscale;
-      line-height:1.5;
-      padding:24px;
-      display:flex;
-      justify-content:center;
-    }
-    .container{
-      width:100%;
-      max-width:var(--maxw);
-    }
-    header{
-      display:flex;
-      gap:20px;
-      align-items:center;
-      background:linear-gradient(90deg, rgba(43,122,120,0.08), rgba(43,122,120,0.02));
-      padding:20px;
-      border-radius:12px;
-      margin-bottom:18px;
-    }
-    .logo{
-      width:84px;
-      height:84px;
-      border-radius:12px;
-      background:linear-gradient(180deg,#ffffff, #e9f2f2);
-      display:flex;
-      align-items:center;
-      justify-content:center;
-      font-weight:700;
-      color:var(--accent);
-      font-size:18px;
-      box-shadow:0 6px 18px rgba(15,23,42,0.06);
-    }
-    h1{margin:0;font-size:26px;}
-    .subtitle{color:var(--muted);margin-top:6px;font-size:14px}
-    main{
-      display:grid;
-      grid-template-columns: 1fr;
-      gap:18px;
-    }
-    .card{
-      background:var(--card);
-      padding:18px;
-      border-radius:10px;
-      box-shadow:0 6px 18px rgba(15,23,42,0.04);
-    }
-    .section-title{
-      display:flex;
-      justify-content:space-between;
-      align-items:center;
-      margin-bottom:10px;
-    }
-    .section-title h2{margin:0;font-size:18px;color:var(--accent)}
-    p{margin:0 0 10px 0}
-    .contact{
-      display:flex;
-      gap:12px;
-      flex-wrap:wrap;
-      align-items:center;
-    }
-    .contact-item{
-      background:#f8fafb;
-      padding:10px 12px;
-      border-radius:8px;
-      font-size:14px;
-      color:#0f172a;
-    }
-    footer{
-      margin-top:12px;
-      text-align:center;
-      color:var(--muted);
-      font-size:13px;
-    }
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farmacia El Rocío</title>
 
-    /* Responsive */
-    @media(min-width:820px){
-      main{
-        grid-template-columns: 1fr 360px;
-        align-items:start;
-      }
-    }
-  </style>
+    <style>
+        body {
+            background-color: #0A2A43;   /* Azul oscuro */
+            color: #F2D16B;             /* Dorado */
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Menú */
+        nav {
+            background-color: #071D30;
+            padding: 15px;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            border-bottom: 2px solid #F2D16B;
+        }
+
+        nav a {
+            color: #F2D16B;
+            text-decoration: none;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: white;
+        }
+
+        h1 {
+            text-align: center;
+            color: #F2D16B;
+            font-size: 40px;
+            margin-top: 30px;
+        }
+
+        .imagen {
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        .imagen img {
+            width: 260px;
+            border-radius: 15px;
+            border: 4px solid #F2D16B;
+        }
+
+        .caja {
+            background: rgba(255, 255, 255, 0.08);
+            padding: 30px;
+            margin: 30px;
+            border-radius: 15px;
+            backdrop-filter: blur(4px);
+            font-size: 18px;
+        }
+
+        h2 {
+            color: #FFD866;
+            border-bottom: 2px solid #FFD866;
+            padding-bottom: 5px;
+        }
+
+        /* Botón de llamada */
+        .call-btn {
+            display: block;
+            width: 250px;
+            margin: 25px auto;
+            background-color: #F2D16B;
+            color: #0A2A43;
+            padding: 15px;
+            text-align: center;
+            border-radius: 10px;
+            font-size: 20px;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .call-btn:hover {
+            background-color: white;
+        }
+
+    </style>
 </head>
+
 <body>
-  <div class="container" role="main">
-    <header>
-      <div class="logo" aria-hidden="true">ER</div>
-      <div>
-        <h1>Farmacia El Rocío</h1>
-        <div class="subtitle">Atención y dispensación de productos medicinales para consumo humano</div>
-      </div>
-    </header>
 
-    <main>
-      <section class="card" aria-labelledby="mision-title">
-        <div class="section-title">
-          <h2 id="mision-title">Misión</h2>
-        </div>
+    <!-- Menú -->
+    <nav>
+        <a href="#mision">Misión</a>
+        <a href="#vision">Visión</a>
+        <a href="#info">Información</a>
+        <a href="tel:072860588">Llamar 📞</a>
+    </nav>
+
+    <h1>FARMACIA EL ROCÍO</h1>
+
+    <!-- Imagen -->
+    <div class="imagen">
+        <img src="310341096_632260351889441_698991076115456590_n.jpg" alt="Logo de la farmacia">
+    </div>
+
+    <a class="call-btn" href="tel:072860588">📞 Llamar a la farmacia</a>
+
+    <div class="caja" id="mision">
+        <h2>MISIÓN</h2>
         <p>
-          Somos una empresa de servicios enmarcada en la atención, dispensación y venta de productos medicinales para el consumo humano con el propósito de contribuir al mejoramiento de la salud de los individuos de la comunidad con calidez, calidad, respeto y responsabilidad.
+            Somos una empresa de servicios enmarcada en la atención, dispensación y venta 
+            de productos medicinales para el consumo humano con el propósito de contribuir 
+            al mejoramiento de la salud de los individuos de la comunidad con calidez, 
+            calidad, respeto y responsabilidad.
         </p>
+    </div>
 
-        <div style="height:8px"></div>
-
-        <div class="section-title">
-          <h2 id="vision-title">Visión</h2>
-        </div>
-        <p id="vision-text">
-          Farmacia el "Rocío", una empresa dedicada a la atención y dispensación de productos medicinales para el consumo humano, aspira a ser una farmacia comunitaria en colaboración con el resto de profesionales sanitarios, servir de interlocutor y guía en la prestación de dichos servicios para lograr el reconocimiento necesario como el profesional experto en medicamentos, y el más cercano y accesible a la población con el compromiso de:
+    <div class="caja" id="vision">
+        <h2>VISIÓN</h2>
+        <p>
+            Farmacia "El Rocío" aspira ser una farmacia comunitaria en colaboración con el 
+            resto de profesionales sanitarios, sirviendo de guía y logrando el reconocimiento 
+            como el profesional experto en medicamentos más cercano y accesible a la población, 
+            con valores de Innovación, Integridad, Liderazgo, Transparencia, Cooperación y Conocimiento.
         </p>
-        <ul>
-          <li>Innovación</li>
-          <li>Integridad</li>
-          <li>Liderazgo</li>
-          <li>Transparencia</li>
-          <li>Cooperación</li>
-          <li>Conocimiento</li>
-        </ul>
-      </section>
+    </div>
 
-      <aside class="card" aria-labelledby="contacto-title">
-        <div class="section-title">
-          <h2 id="contacto-title">Contacto</h2>
-        </div>
+    <div class="caja" id="info">
+        <h2>INFORMACIÓN</h2>
+        <p><b>Dirección:</b> Yanahurco y Cordillera</p>
+        <p><b>Teléfono:</b> 07-2860588</p>
+        <p><b>RUC:</b> 0102793340001</p>
+    </div>
 
-        <div class="contact">
-          <div class="contact-item"><strong>Dirección:</strong><br> Yanahurco y Cordillera</div>
-          <div class="contact-item"><strong>Teléfono:</strong><br><a href="tel:+5972660588" style="color:inherit;text-decoration:none">07-2660588</a></div>
-          <div class="contact-item"><strong>RUC:</strong><br>0102793340001</div>
-        </div>
-
-        <hr style="margin:14px 0; border: none; height:1px; background:#eef3f3">
-
-        <div style="font-size:14px; color:var(--muted)">
-          <strong>Nombre comercial:</strong><br> FARMACIA EL ROCÍO
-        </div>
-
-        <div style="margin-top:12px; font-size:13px; color:var(--muted)">
-          <em>Horario orientativo:</em><br>
-          Lunes a Viernes: 08:00 - 20:00<br>
-          Sábados: 09:00 - 14:00
-        </div>
-      </aside>
-    </main>
-
-    <footer>
-      © <span id="anio"></span> Farmacia El Rocío — Todos los derechos reservados.
-    </footer>
-  </div>
-
-  <script>
-    // set current year in footer
-    document.getElementById('anio').textContent = new Date().getFullYear();
-  </script>
 </body>
 </html>
